@@ -7,7 +7,7 @@
 
 ---
 
-*The fighting game inspired by the Baterbonians!*
+*A fighting game inspired by the Baterbonians!*
 
 <br>
 
